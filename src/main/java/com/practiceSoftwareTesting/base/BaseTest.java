@@ -6,13 +6,13 @@ import io.qameta.allure.Step;
 
 public class BaseTest extends BasePage {
 
-//    @Before
-//    public void before() {
-//        String url = "https://www.practicesoftwaretesting.com";
-//        page.navigate(url);
-//        System.out.println("Navigated to: " + url);
-//        validateSmoothLaunch();
-//    }
+    @Before
+    public void before() {
+        String url = "https://www.practicesoftwaretesting.com";
+        page.navigate(url);
+        System.out.println("Navigated to: " + url);
+        validateSmoothLaunch();
+    }
 
     @Step("Validate smooth launch")
     public void validateSmoothLaunch() {
